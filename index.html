@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>selamat malam</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #eb83cc;
+            margin: 0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+            
+        }
+        .card {
+            background-color: #ffffff;
+            width: 350px;
+            border-radius: 15px;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+            text-align: center;
+            padding: 20px;
+        }
+        .card img {
+            width: 100%;
+            height: auto;
+            border-radius: 15px 15px 0 0;
+        }
+        .card h1 {
+            color: #e45eb7;
+            margin: 20px 0 10px;
+            font-size: 24px;
+        }
+        .card p {
+            color: #555;
+            font-size: 16px;
+            line-height: 1.5;
+            margin-bottom: 20px;
+        }
+        .button {
+            background-color: #d53a47;
+            color: #ffffff;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 20px;
+            cursor: pointer;
+            text-decoration: none;
+            font-size: 14px;
+        } 
+        .button:hover {
+            background-color: #b3303b;
+        }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <h1>i love you more sayang</h1>
+        <p> sayang tau gaa? aku tu lovyouuu lovyouuu banget sampe kadang bingung harus ungkapin pake kata apa lagi
+            selain lovyouuu moreee sayanggg. kamu tu kaya detak jantungku, ngilang dikit aja, rasany ga hidup. setiap
+            hariny, aku makin lovyouuu, makin sayanggg, makin ga bisa jauh dari kamu, tapi kita jauh ya gabisa ketemu 
+            tiap hari. klo kamu tanyaa "sayang banget yaa?", jawabanku "iyaaaaa, lovyouuu moreee sayanggg". tidak cukup
+            pake sayang, harus pake more biar kamu tau lebayny rasaaa inii karenaa kamuu ituu bukan sekedar orang spesial,
+            kamu rumah, tempat ternyaman, dan bagian bagian terpenting hari hariku, pokokny lovyou moreee sayanggg akuuu,
+            princes akuuu, semesta akuuu, dannn ga akan pernah kurang, yang ada makin nambah cintaaaku ke kamuuu
+        </p>
+    </div>
+<audio autoplay loop>
+    <source src="audio/aaa.mp3" type=" audio/mpeg" />
+  </audio>
+  <script>
+    document.addEventListener("DOMContentLoaded", function () {
+      const audio = document.querySelector("audio");
+      const userInteraction = () => {
+        audio.play();
+        document.removeEventListener("click", userInteraction);
+      };
+      document.addEventListener("click", userInteraction);
+    });
+  </script>
+</body>
+</html> 
